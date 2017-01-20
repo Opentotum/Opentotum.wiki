@@ -1,7 +1,8 @@
 1. Getting started  
 * Hardware Overview  
  * Electronics Overview  
- *  Mechanical Overview  
+ *  Mechanical Overview
+  * [[Z-axis|z-axis]]
  *  Hardware Troubleshooting  
 * 3D Printing  
 * CNC subtractive Machining  
