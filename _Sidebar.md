@@ -2,7 +2,7 @@
 * Hardware Overview  
  * Electronics Overview  
  *  Mechanical Overview
-   * [[Z-axis|z-axis]]
+    * [[Z-axis|z-axis]]
     * [[Feeder|Feeder]]
     * [[Filament|filament]]
     * [[Spindle|spindle]]
