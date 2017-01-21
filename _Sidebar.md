@@ -2,9 +2,9 @@
 * Hardware Overview  
  * Electronics Overview  
  *  Mechanical Overview
-    * [[Z-axis|z-axis]]
-    * [[Feeder|Feeder]]
-    * [[Spindle|spindle]]
+  * [[Z-axis|z-axis]]
+   * [[Feeder|Feeder]]
+   * [[Spindle|spindle]]
 
  *  Hardware Troubleshooting  
 * 3D Printing  
