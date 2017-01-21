@@ -2,12 +2,11 @@
 * Hardware Overview  
  * Electronics Overview
     * [[Totumduino|totumduino]] 
- *  Mechanical Overview
+ *  Mechanical Overview 
     * [[Z-axis|z-axis]]
     * [[Feeder|Feeder]]
     * [[Filament|filament]]
     * [[Spindle|spindle]]
-
  *  Hardware Troubleshooting  
 * 3D Printing  
 * CNC subtractive Machining  
