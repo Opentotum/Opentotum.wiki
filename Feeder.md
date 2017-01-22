@@ -1,3 +1,5 @@
+**As of Jan 22, 2017, this is written for the v1 feeder, which has the push button on it**
+
 Information extracted from the forum entry [[Sleeve over PTFE tube| http://www.fabtotum.com/forums/topic/sleeve-over-ptfe-tube]]
 
 The feeder is in the rear compartment and is used to feed the filament from the spool to the extruder. There are two PTFE tubes with an OD of 4mm and an ID of 2mm that connect to the feeder that are used as a low friction path for guiding the filament. One is on the top of the feeder and goes to the extruder and the other is on the bottom of the feeder and goes to the filament spool bay on the right side of the fab (when looking from the front). The top PTFE tube has a sleeve over it that is used to increase the stiffness of the top PTFE tube near the feeder as it tends to bend when the Z axis is at the top of its travel. This sleeve should be slid up against the feeder. It will be partially in and partially out of the rear compartment.
@@ -33,35 +35,35 @@ A potentially more thorough cleaning involves taking the feeder out of the FABto
 2. Remove the bed. 
 3. Start by removing the back cover, you'll see the following:
 
-missing image: **rcmaniac25_exposedback.jpg**
+![Exposed FABtotum Backpanel](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_exposedback.jpg)
 
 4. Disconnect power from the motor:
 
-missing image: **rcmaniac25_feederpower.jpg**
+![Feeder Power Connector](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederpower.jpg)
 
 5. You need to remove the back cover of the print area. The plate has 4 screws on the bottom of the print area, and 2 at the top:
 
-missing image: **rcmaniac25_printvolumebackcoverscrews.jpg** 
+![Screw Positions](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_printvolumebackcoverscrews.jpg)
 
 6. Once the screws are removed, you can start to remove the panel. You'll need to move the head towards the front of the printer so when removing the bed **WATCH OUT FOR THE RIBBON CABLE!!!**. Note, we lowered the bed so we could actually maneuver the back panel out without damaging the ribbon cable and just overall making it easier to remove: 
 
-missing image: **rcmaniac25_printvolumebackcoverpartialremoval.jpg**
+![Removing the back cover](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_printvolumebackcoverpartialremoval.jpg)
 
 7. Once removed you'll have a see through printer for a bit: 
 
-missing image: **rcmaniac25_printvolumebackcoverremoved.jpg**
+![See-through printer](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_printvolumebackcoverremoved.jpg)
 
-8. From the print area, there are 3 screws holding the feeder on, remove those and the feeder will come off. The 4th Axis attachment is meant to slide through the hole, but it may be tight. Gently wiggle the feeder back and forth to walk the attachment out through the hole if it is a tight fit. You can use a file to make the hole slightly larger to aid in subsequent assembly/dissassembly. This picture shows the screw holes from the back of the printer: 
+8. From the print area, there are 3 screws holding the feeder on, remove those and the feeder will come off. The 4th Axis attachment is meant to slide through the hole, but it may be tight. Gently wiggle the feeder back and forth to walk the attachment out through the hole if it is a tight fit. You can use a file to make the hole slightly larger to aid in subsequent assembly/disassembly. This picture shows the screw holes from the back of the printer: 
 
-missing image: **rcmaniac25_feedermount.jpg** 
+![Feeder Mount](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feedermount.jpg)
 
 9. Now you can do any maintenance of cleaning of the feeder, free of it's prison… Front and back of feeder: 
 
-missing image: **rcmaniac25_feederfront.jpgrcmaniac25_feederback.jpg** 
+![Feeder Front](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederfront.jpg)
+![Feeder Back](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederback.jpg)
 
 10. For cleaning, you're going to want to remove the bearing that holds the filament to the driving bolt (the thing with teeth that actually pulls the filament). To do that, remove the screw with the large spacing washer on it. For reference, it's screw D located from this forum post. With that, the bearing will fall out and you can clean the inside of the feeder. In the provided picture, some debris are visible: 
 
-missing image: **rcmaniac25_feederdrivingbolt.jpg**
-
+![Feeder Driving Bolt](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederdrivingbolt.jpg)
 
 If you want to get an idea of the thorough cleaning procedure, check out our customers' video here.
