@@ -64,6 +64,6 @@ A potentially more thorough cleaning involves taking the feeder out of the FABto
 
 10. For cleaning, you're going to want to remove the bearing that holds the filament to the driving bolt (the thing with teeth that actually pulls the filament). To do that, remove the screw with the large spacing washer on it. For reference, it's screw D located from this forum post. With that, the bearing will fall out and you can clean the inside of the feeder. In the provided picture, some debris are visible: 
 
-![Feeder Driving Bolt](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederdrivingbolt.jpg)
+![Feeder Driving Bolt](https://github.com/imarin2/Opentotum/blob/master/imgs/feeder/rcmaniac25_feederdrovingbolt.jpg)
 
-If you want to get an idea of the thorough cleaning procedure, check out our customers' video here.
+If you want to get an idea of the thorough cleaning procedure, check out our customers' video [here](https://www.youtube.com/watch?v=CdVoyLfozyo).
