@@ -2,6 +2,7 @@
 * Hardware Overview  
  * Electronics Overview
     * [[Totumduino|totumduino]] 
+    * [[Camera|camera]]
  *  Mechanical Overview 
     * [[Z-axis|z-axis]]
     * [[Feeder|Feeder]]
