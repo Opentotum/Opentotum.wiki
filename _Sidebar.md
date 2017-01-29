@@ -11,7 +11,7 @@
  *  Hardware Troubleshooting  
 * 3D Printing  
 * CNC subtractive Machining  
- * [[Hello World!|CNC-subtractive-machining:-Hello-World]]   
+ * [[Hello World!|Hello-World]]   
  * [[2D Milling Workflow|CNC-subtractive-machining:-2D-Milling-workflow]]  
  * [[3D Milling Workflow|CNC-subtractive-machining:-3D-Milling-workflow]]    
  * [[4Axis Milling Workflow|CNC-subtractive-machining:-4-Axis-milling-workflow]]  
