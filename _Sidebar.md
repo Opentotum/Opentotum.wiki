@@ -17,11 +17,11 @@
  * [[4Axis Milling Workflow|4-Axis-milling-workflow]]  
  * [[PCB Milling Workflow (with PCB Mill plugin)|PCB-Milling-Workflow-(with-PCBMill)]]  
  * [[PCB Milling Workflow (without PCB Mill plugin)|PCB-Milling-Workflow-(without-PCBMill)]]    
- * [[CAM Software|CNC-subtractive-machining:-CAM-Software]]  
- * [[Fusion 360 CAM setting|CNC-subtractive-machining:-Fusion-360-CAM-setting]]  
- * [[Mills and drills|CNC-subtractive-machining:-Mill-and-drills]]  
- * [[Materials|CNC-subtractive-machining:-Materials]]  
- * [[Post-Processors|CNC-subtractive-machining:-Post-Processors]]  
+ * [[CAM Software|CAM-Software]]  
+ * [[Fusion 360 CAM setting|Fusion-360-CAM-setting]]  
+ * [[Mills and drills|Mill-and-drills]]  
+ * [[Materials|Materials]]  
+ * [[Post-Processors|Post-Processors]]  
 * 3D Scanning  
 * Software  
 * Development  
