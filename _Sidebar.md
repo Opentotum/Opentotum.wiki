@@ -12,11 +12,11 @@
 * 3D Printing  
 * CNC subtractive Machining  
  * [[Hello World!|Hello-World]]   
- * [[2D Milling Workflow|CNC-subtractive-machining:-2D-Milling-workflow]]  
- * [[3D Milling Workflow|CNC-subtractive-machining:-3D-Milling-workflow]]    
- * [[4Axis Milling Workflow|CNC-subtractive-machining:-4-Axis-milling-workflow]]  
- * [[PCB Milling Workflow (with PCB Mill plugin)|CNC-subtractive-machining:-PCB-Milling-Workflow-(with-PCBMill)]]  
- * [[PCB Milling Workflow (without PCB Mill plugin)|CNC-subtractive-machining:-PCB-Milling-Workflow-(without-PCBMill)]]    
+ * [[2D Milling Workflow|2D-Milling-workflow]]  
+ * [[3D Milling Workflow|3D-Milling-workflow]]    
+ * [[4Axis Milling Workflow|4-Axis-milling-workflow]]  
+ * [[PCB Milling Workflow (with PCB Mill plugin)|PCB-Milling-Workflow-(with-PCBMill)]]  
+ * [[PCB Milling Workflow (without PCB Mill plugin)|PCB-Milling-Workflow-(without-PCBMill)]]    
  * [[CAM Software|CNC-subtractive-machining:-CAM-Software]]  
  * [[Fusion 360 CAM setting|CNC-subtractive-machining:-Fusion-360-CAM-setting]]  
  * [[Mills and drills|CNC-subtractive-machining:-Mill-and-drills]]  
