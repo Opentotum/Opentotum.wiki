@@ -12,7 +12,7 @@
 
 **G29** – Detailed Z-Probe, probes the bed at 3 or more points. Will fail if you haven’t homed yet.  
 **G30** – Single Z Probe, probes bed at current XY location S searching Z length  
-**G38 S** – External Z Conductive Probe, feedrate defaults to 120 mm/sec, feedrate limited to 200 mm/sec maximum. Use M746 to activate and deactivate (see Factotum custom M codes below)  
+**G38 S** – External Z Conductive Probe, feedrate defaults to 120 mm/sec, feedrate limited to 200 mm/sec maximum. Use M746 to activate and deactivate (see Fabtotum custom M codes below)  
 
 **G90** – Use Absolute Coordinates  
 **G91** – Use Relative Coordinates  
