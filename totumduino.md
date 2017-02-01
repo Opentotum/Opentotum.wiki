@@ -16,6 +16,7 @@
 * Second Extruder temp
 * Head connector (this includes: Milling motor control, Extruder 1 heat control, Servo control, Servo powering, * Laser control & power, Head light power, probe input,fan control and an I2C bus, X endstops, led controls.
 * Board Fan power
+* additional 5V supply for Raspberry Pi (added to a later Revision of V1)
 
 ## Firmware
 
