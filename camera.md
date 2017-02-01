@@ -1,6 +1,9 @@
 RaspiCam
 --------
-The camera, which is used for 3D-scanning and Computer vision, is mounted on the Y axis, below the left-side linear bearing.
+
+<img src="https://github.com/imarin2/Opentotum/blob/master/imgs/camera/RaspiCam_in_fabtotum-3DRender_only_marked.png" height=200>
+
+The camera, which is used for 3D-Scanning and Computer Vision, is mounted on the Y axis, below the left-side linear bearing.
 The camera assembly is composed by the following parts:
 
 - A standard issue RPI-Camera Module
@@ -9,7 +12,7 @@ The camera assembly is composed by the following parts:
 
 The camera is calibrated to focus on a specific distance instead of infinite. This is accomplished by turning the 3.5mm lens casing on top of the module. The RPI camera is well known to suffer from static shocks.
 
-You can find complete raspicam Specs (PDF) [[here|http://www.raspberrypi.org/wp-content/uploads/2013/07/RaspiCam-Documentation.pdf]] and official software [[here | https://www.raspberrypi.org/documentation/raspbian/applications/camera.md]]
+You can find complete raspicam Specs (PDF) [[here|http://www.raspberrypi.org/wp-content/uploads/2013/07/RaspiCam-Documentation.pdf]] and official Software [[here | https://www.raspberrypi.org/documentation/raspbian/applications/camera.md]]
 
 Board size: 25 x 24 mm (not including flex cable).
 
