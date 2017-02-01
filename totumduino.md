@@ -1,5 +1,5 @@
 # Totumduino
-![](https://github.com/imarin2/Opentotum/blob/master/imgs/totumduinoV1/totumduino_1.jpg)
+![test](https://github.com/imarin2/Opentotum/blob/master/imgs/totumduinoV1/totumduino_1.JPG)
 ## Features
 
 * 4 axis connector
