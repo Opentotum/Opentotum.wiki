@@ -32,7 +32,10 @@
  * Hardware Improvements  
  * Additional Firmware / plugins  
 * DIY Heads  
-    * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]] 
+    * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]]  
+* Mods 
+    * [[A's hybrid bed v1 pogo pins removal|hybrid-bed-v1-pogo-removal]]
+    * [[Converting a hybrid head v1 into a milling head|hybrid-head-v1-extruder-removal]]
 * About Fabtotum  
 * Additional Resources  
  * Community Created Models  
