@@ -31,7 +31,8 @@
  * Additional parts  
  * Hardware Improvements  
  * Additional Firmware / plugins  
- * DIY Heads  
+* DIY Heads  
+    * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]] 
 * About Fabtotum  
 * Additional Resources  
  * Community Created Models  
