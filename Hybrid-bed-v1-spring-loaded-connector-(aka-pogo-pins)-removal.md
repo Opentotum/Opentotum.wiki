@@ -6,3 +6,4 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 1. Unscrew the PCB from the Z axis arm
 2. Unsolder one of the three connectors on the PCB
 [[images/heted_bed_v1_pogo_mod-remove_connectors_from_PCB1.jpg]]
+[[images/heted_bed_v1_pogo_mod-remove_connectors_from_PCB2.jpg]]
