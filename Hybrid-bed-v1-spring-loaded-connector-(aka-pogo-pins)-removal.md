@@ -5,8 +5,10 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 # Process
 1. Unscrew the PCB from the Z axis arm
 2. Unsolder one of the three connectors on the PCB, this connector will become the bed connector
-[[images/heted_bed_v1_pogo_mod-remove_connectors_from_PCB1.jpg]]
-[[images/heted_bed_v1_pogo_mod-remove_connectors_from_PCB2.jpg]]
+[[images/heated_bed_v1_pogo_mod-remove_connectors_from_PCB1.jpg]]
+[[images/heated_bed_v1_pogo_mod-remove_connectors_from_PCB2.jpg]]
 3. Unsolder all the two spring loaded connectors on the heated bed, clean  the solder pads
-[[images/heted_bed_v1_pogo_mod-remove_connectors_from_bed1.jpg]]
-[[images/heted_bed_v1_pogo_mod-remove_connectors_from_bed2.jpg]]
+[[images/heated_bed_v1_pogo_mod-remove_connectors_from_bed1.jpg]]
+[[images/heated_bed_v1_pogo_mod-remove_connectors_from_bed2.jpg]]
+4. Solder the heater, the LEDs and the thermistor wires, for heater i have used two 1,5 mm<sup>2</sup> wires
+[[images/heated_bed_v1_pogo_mod-solder_heater_wires.jpg]]
