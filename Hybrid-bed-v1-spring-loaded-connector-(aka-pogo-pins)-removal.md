@@ -15,3 +15,6 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 5. Intermediate check of functionality: i have connected a temporary 100 kOhm resistor to the thermistor wires (white) and a multimeter for voltage read to the heater wires (big black wires)
 [[images/heated_bed_v1_pogo_mod-check_functionality1.jpg]]
 [[images/heated_bed_v1_pogo_mod-check_functionality2.jpg]]
+
+
+**TO BE CONTINUED...**
