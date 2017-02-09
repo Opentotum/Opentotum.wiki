@@ -2,6 +2,9 @@
 
 This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spring loaded connectors (aka pogo pins), after this mod swapping between heated bed and milling bed isn't very fast but printing at high bed temp it's much more reliable compared with the bed with spring loaded contacts, if the heating started in a cold room it's very fast, no more sparks :)
 
+# Disclaimer
+The electrical currents on play are high, CAUTION!!! The author of the article on this wiki (Alessio Cavalieri) assumes no responsibility for any damage caused by the failure of the mod, and consequent damages to things and persons, MOD AT YOUR OWN RISK!
+
 # Process
 1. Unscrew the PCB from the Z axis arm
 2. Unsolder one of the three connectors on the PCB, this connector will become the bed connector
@@ -32,3 +35,5 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 10. Put the bed on the magnet holders and connect the terminals
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-connect_the_terminals1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-connect_the_terminals2.jpg]]
+
+If all went right, after powering on the FABtotum should be read in FABui the bed temperature and works both the heating and the red LEDs on the bed.
