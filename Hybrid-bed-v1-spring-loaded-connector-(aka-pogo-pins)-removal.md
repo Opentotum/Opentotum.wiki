@@ -21,3 +21,14 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 7. With sandpaper, remove the solder mask from heater PCB, in order to show the copper layer of the heater terminals
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-sandpaper_PCB_soldermask1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-sandpaper_PCB_soldermask2.jpg]]
+8. Solder the heater wires
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_heater_wires1.jpg]]
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_heater_wires2.jpg]]
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_heater_wires3.jpg]]
+9. Solder the LEDs and the thermistor wires
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires1.jpg]]
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires2.jpg]]
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires2.jpg]]
+
+
+
