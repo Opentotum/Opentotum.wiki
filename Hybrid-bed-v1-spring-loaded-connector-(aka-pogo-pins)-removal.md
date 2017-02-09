@@ -1,13 +1,13 @@
 # Objective
 
-This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spring loaded connectors (aka pogo pins), after this mod swapping between heated bed and milling bed isn't very fast but printing at high bed temp it's much more reliable compared with the bed with spring loaded contacts, if the heating started in a cold room it's very fast, no sparks :)
+This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spring loaded connectors (aka pogo pins), after this mod swapping between heated bed and milling bed isn't very fast but printing at high bed temp it's much more reliable compared with the bed with spring loaded contacts, if the heating started in a cold room it's very fast, no more sparks :)
 
 # Process
 1. Unscrew the PCB from the Z axis arm
 2. Unsolder one of the three connectors on the PCB, this connector will become the bed connector
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-remove_connectors_from_PCB1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-remove_connectors_from_PCB2.jpg]]
-3. Unsolder all the two spring loaded connectors on the heated bed, clean  the solder pads
+3. Unsolder all the two spring loaded connectors on the heated bed, clean the solder pads
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-remove_connectors_from_bed1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-remove_connectors_from_bed2.jpg]]
 4. Solder the heater, the LEDs and the thermistor wires, for heater i have used two 1,5 mm<sup>2</sup> wires
@@ -15,6 +15,7 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 5. Intermediate check of functionality: i have connected a temporary 100 kOhm resistor to the thermistor wires (white) and a multimeter for voltage read to the heater wires (big black wires)
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-check_functionality1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-check_functionality2.jpg]]
+6. If the check goes ok, put some heat shrink tube on the wires and lock them all with a cable ties and another big heat shrink on all
+[[images/heated_bed_v1_pogo_mod/heted_bed_v1_pogo_mod-cable_ties_heat_shrink_tube1.jpg]]
+[[images/heated_bed_v1_pogo_mod/heted_bed_v1_pogo_mod-cable_ties_heat_shrink_tube2.jpg]]
 
-
-**TO BE CONTINUED...**
