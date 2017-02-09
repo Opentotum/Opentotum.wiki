@@ -28,7 +28,7 @@ This guide is focused to bypass the heated bed v1 PCB and the heated bed v1 spri
 9. Solder the LEDs and the thermistor wires
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires1.jpg]]
 [[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires2.jpg]]
-[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires2.jpg]]
+[[images/heated_bed_v1_pogo_mod/heated_bed_v1_pogo_mod-solder_led_thermistor_wires3.jpg]]
 
 
 
