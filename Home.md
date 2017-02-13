@@ -1,15 +1,15 @@
-![Fabtotum_render](imgs/manual.jpg)
+[Fabtotum_render](imgs/manual.jpg)
 
 ## Getting started ##
 
 
-![Fabtotum Specs V1](fabtotum_specs_v1.md)  
-![Uboxing Videos YT](https://www.youtube.com/results?search_query=fabtotum+unboxing)  
-![First Setup and Calibration](calibration_and_setup.md)  
-![Network Configuration](network.md)  
-![Hello World](hello_world.md)  
-![File Management](file_management.md)  
-![Troubleshooting](troubledhooting.md)  
+[Fabtotum Specs V1](fabtotum_specs_v1.md)  
+[Uboxing Videos YT](https://www.youtube.com/results?search_query=fabtotum+unboxing)  
+[First Setup and Calibration](calibration_and_setup.md)  
+[Network Configuration](network.md)  
+[Hello World](hello_world.md)  
+[File Management](file_management.md)  
+[Troubleshooting](troubledhooting.md)  
 
 
     |
