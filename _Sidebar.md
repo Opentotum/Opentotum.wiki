@@ -36,6 +36,8 @@
 * Mods 
     * [[Alessio's hybrid bed v1 pogo pins removal|Hybrid-bed-v1-spring-loaded-connector-(aka-pogo-pins)-removal]]
     * [[Converting a hybrid head v1 into a milling head|hybrid-head-v1-extruder-removal]]
+* Plugins  
+    * [[Tohara's joystickjog plugin|joystickjog]]
 * About Fabtotum  
 * Additional Resources  
  * Community Created Models  
