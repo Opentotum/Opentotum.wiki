@@ -30,7 +30,8 @@
  * Versions  
  * Additional parts  
  * Hardware Improvements  
- * Additional Firmware / plugins  
+ * Additional Firmware  
+ * [[Force Totumduino flashing|force-totumduino-flashing]]
 * DIY Heads  
     * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]]  
 * Mods 
