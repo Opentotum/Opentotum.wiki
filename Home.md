@@ -3,13 +3,13 @@
 ## Getting started ##
 
 
-[Fabtotum Specs V1](fabtotum_specs_v1.md)  
+[Fabtotum Specs V1](fabtotum_specs_v1)  
 [Unboxing Videos on Youtube](https://www.youtube.com/results?search_query=fabtotum+unboxing)  
-[First Setup and Calibration](calibration_and_setup.md)  
-[Network Configuration](network.md)  
-[Hello World](hello_world.md)  
-[File Management](file_management.md)  
-[Troubleshooting](troubledhooting.md)  
+[First Setup and Calibration](calibration_and_setup)  
+[Network Configuration](network)  
+[Hello World](hello_world)  
+[File Management](file_management)  
+[Troubleshooting](troubledhooting)  
 
 
 ## Hardware Overview ##
@@ -17,66 +17,60 @@
 ### Electronics Overview ###
 
 The Fabtotum uses the following electronic components:  
-* [Raspberry Pi](raspberry_pi.md)
-* [Totumduino](totumduino.md)
-* [Raspberry Pi Camera](camera.md)
+* [Raspberry Pi](raspberry_pi)
+* [Totumduino](totumduino)
+* [Raspberry Pi Camera](camera)
 * Linelaser for Scanning (integrated in the Carriage)
-* [Powersupply](psu.md)
+* [Powersupply](psu)
 
 ### Mechanical Overview ###
 
 The Fabtotum consists of the following parts:
-* [CoreXY System](coreXY_fabtotum.md)  
-* [Z-Axis](Z-Axis.md)  
-* [A/E-axis](A-E-Axis.md)  
-* [Hybrid Head](hybrid_head.md)  
-* [Milling Head](milling_head.md)  
-* [Print Head V2](print_head_V2.md)  
-* [Laser Head](laser_head.md)  
-* [Feeder](feeder.md)  
-* [Hybrid bed](hybrid_bed.md)  
-* [Hybrid bed V2](hybrid_bed_V2.md)  
-* [Extruder](extruder.md)  
-* [Filament](filament.md)  
-* [Spindle](spindle.md)  
-* [Mills and Drills](mills-drills.md)  
-* [Frame](frame.md)  
-* [Casepanels](casepanels.md)  
-* [Limit Switches](limit_switches.md)  
-
-
-
-    |
-    |
-    V   WIP Please help cleanup if you want :)
-
-## Hardware Troubleshooting ##
-
-[head_troubleshooting|Hybrid Head and/or Printing head V2 )
-[resistance_test|Resistance and thermistor testing)
-[flex_cable|Head Flex cable)
-[belt_tightening|Belt tightening)
-[bed_troubleshooting|Hybrid bed)
-[sd|SD Card )
-
-----
+* [CoreXY System](coreXY_fabtotum)  
+* [Z-Axis](z-axis)  
+* [A/E-axis](a-e-axis)  
+* [Hybrid Head](hybrid_head)  
+* [Milling Head](milling_head)  
+* [Print Head V2](print_head_V2)  
+* [Laser Head](laser_head)  
+* [Feeder](feeder)  
+* [Hybrid bed](hybrid_bed)  
+* [Hybrid bed V2](hybrid_bed_V2)  
+* [Extruder](extruder)  
+* [Filament](filament)  
+* [Spindle](spindle)  
+* [Mills and Drills](mills-drills)  
+* [Frame](frame)  
+* [Casepanels](casepanels)  
+* [Limit Switches](limit_switches)  
 
 ## 3D Printing ##
 
-[hello_world_3d|Hello World!)
-[stick|Getting 3D prints to Stick to the build platform)
-[samples|Samples)
+[Hello World](hello_world_3d)  
+[Getting 3D prints to stick to the build platform](stick)  
+[Finished Prints / Samples](samples)  
 
-\\
-[cura|Slicing with Cura)
-[slic3r|Slicing with Slic3r)
-[craftware|Slicing with Craftware)
+### Slicing Tipps ###
 
-\\
-[materials|Materials)
-[finishing|Finishing)
-[mantainance|Maintenance)
-[3d_troubleshooting|Troubleshooting)
+[Slicing with Cura](cura)  
+[Slicing with Slic3r](slic3r)  
+[Slicing with Craftware](craftware)  
+[Slicer Configs for Craftware, Cura and Slic3r by Fabtotum](https://github.com/FABtotum/FAB_Configs)
+
+[Printable Materials](filament)
+[Finishing](finishing)
+[Maintainance](maintenance)
+[Troubleshooting](3d_troubleshooting)
+
+
+
+
+
+
+    |  
+    |  
+    V   WIP Please help cleanup if you want :)  
+
 
 ----
 
@@ -154,6 +148,8 @@ The Fabtotum consists of the following parts:
 [diyheads:protohead_imarin|Protohead (Imarin))
 
 ----
+
+### [Hardware Troubleshooting](troubleshooting) ###
 
 ## About Fabtotum ##
 
