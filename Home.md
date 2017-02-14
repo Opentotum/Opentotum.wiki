@@ -1,4 +1,4 @@
-![Fabtotum_render](images/manuals.jpg)
+![Fabtotum_render](images/renderings/manuals.jpg)
 
 ## Getting started ##
 
