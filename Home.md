@@ -1,4 +1,4 @@
-![Fabtotum_render](https://github.com/Opentotum/Opentotum/blob/master/imgs/renderings/manuals.jpg)
+![Fabtotum_render](images/manuals.jpg)
 
 ## Getting started ##
 
