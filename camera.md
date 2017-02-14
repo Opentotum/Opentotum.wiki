@@ -1,7 +1,7 @@
 RaspiCam
 --------
 
-<img src="https://github.com/imarin2/Opentotum/blob/master/imgs/camera/RaspiCam_in_fabtotum-3DRender_only_marked.png" height=200>
+<img src="images/camera/RaspiCam_in_fabtotum-3DRender_only_marked.png" height=200>
 
 The camera, which is used for 3D-Scanning and Computer Vision, is mounted on the Y axis, below the left-side linear bearing.
 The camera assembly is composed by the following parts:
