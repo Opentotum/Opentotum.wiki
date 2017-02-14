@@ -64,17 +64,17 @@ The Fabtotum consists of the following mechanical parts:
 
 ## CNC subtractive Machining ##
 
-[Hello World](hello_world_cnc)  
-[2D Milling Workflow](2d_milling_workflow)  
-[3D Milling Workflow](3d_milling_workflow)  
-[4Axis Milling Workflow](4axis_milling_workflow)  
-[PCB Milling Workflow](pcb_milling_workflow)  
-[PCB Milling Workflow (without PCB Mill plugin)](pcb_milling_workflow2)  
-[CAM Software](cam_softwares)  
-[Fusion 360 CAM setting](fusion_360)  
-[Mills and drills](mills_drills)  
+[Hello World](hello-world-cnc)  
+[2D Milling Workflow](2d-milling-workflow)  
+[3D Milling Workflow](3d-milling-workflow)  
+[4Axis Milling Workflow](4-axis-milling-workflow)  
+[PCB Milling Workflow](PCB-Milling-Workflow-(without-PCBMill))  
+[PCB Milling Workflow (without PCB Mill plugin)](PCB-Milling-Workflow-(with-PCBMill))  
+[CAM Software](cam_software)  
+[Fusion 360 CAM setting](Fusion-360-CAM-setting)  
+[Mills and drills](Mill-and-drills)  
 [Materials](materials_cnc)  
-[Post-Processors](cnc_post_processors)  
+[Post-Processors](CNC-Post-Processors)  
 
 ## Scanning ##
 
