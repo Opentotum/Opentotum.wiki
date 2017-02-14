@@ -16,7 +16,7 @@
 
 ### Electronics Overview ###
 
-The Fabtotum uses the following electronic components:  
+The Fabtotum consists of the following electronic components:  
 * [Raspberry Pi](raspberry_pi)
 * [Totumduino](totumduino)
 * [Raspberry Pi Camera](camera)
@@ -25,7 +25,7 @@ The Fabtotum uses the following electronic components:
 
 ### Mechanical Overview ###
 
-The Fabtotum consists of the following parts:
+The Fabtotum consists of the following mechanical parts:
 * [CoreXY System](coreXY_fabtotum)  
 * [Z-Axis](z-axis)  
 * [A/E-axis](a-e-axis)  
@@ -62,6 +62,35 @@ The Fabtotum consists of the following parts:
 [Maintainance](maintenance)
 [Troubleshooting](3d_troubleshooting)
 
+## CNC subtractive Machining ##
+
+[Hello World](hello_world_cnc)  
+[2D Milling Workflow](2d_milling_workflow)  
+[3D Milling Workflow](3d_milling_workflow)  
+[4Axis Milling Workflow](4axis_milling_workflow)  
+[PCB Milling Workflow](pcb_milling_workflow)  
+[PCB Milling Workflow (without PCB Mill plugin)](pcb_milling_workflow2)  
+[CAM Software](cam_softwares)  
+[Fusion 360 CAM setting](fusion_360)  
+[Mills and drills](mills_drills)  
+[Materials](materials_cnc)  
+[Post-Processors](cnc_post_processors)  
+
+## Scanning ##
+
+[Your First Scan](hello_world_scan)  
+[Rotational Scanning](rotational_scanning)  
+[Swipe-scanning](scanning_swipe_scanning)  
+[Probing](probing)  
+[Photogrammetry](photogrammetry)  
+
+## Software ##
+
+[G-Code](G-Code)  
+[Flashing an SD FABUI image](sd_flash)  
+[FABUI Versions](fabuiversions)  
+
+
 
 
 
@@ -71,50 +100,13 @@ The Fabtotum consists of the following parts:
     |  
     V   WIP Please help cleanup if you want :)  
 
-
-----
-
-## CNC subtractive Machining ##
-
-[hello_world_cnc|Hello World!)
-[2d_milling_workflow|2D Milling Workflow)
-[3d_milling_workflow|3D Milling Workflow)
-[4axis_milling_workflow|4Axis Milling Workflow)
-[pcb_milling_workflow|PCB Milling Workflow)
-[pcb_milling_workflow2|PCB Milling Workflow (without PCB Mill plugin))
-[cam_softwares|CAM Software)
-[fusion_360|Fusion 360 CAM setting)
-[mills_drills|Mills and drills )
-[materials_cnc|Materials)
-[cnc_post_processors|Post-Processors) \\
-----
-
-## Scanning ##
-
-[hello_world_scan|Your First Scan)
-[rotational_scanning|Rotational Scanning)
-[scanning_swipe_scanning|Swipe-scanning)
-[probing|Probing)
-[photogrammetry|Photogrammetry)
-
-----
-
-## Software ##
-
-[software:gcodes|GCODE)
-[sdflashing|Flashing an SD FABUI image)
-[updates|Updates)
-[fabuiversions|FABUI Versions)
-
-----
-
 ## Development ##
 
-[open_source|Open Source & the FABtotum Personal Fabricator)
-[upgrades-third-party_heads|Third-party Heads)
-[firmware_development|Firmware development: Downloading FABlin, compiling and flashing a new firmware)
-[forum.fabtotum.cc:showthread.php|Writing plugins: Hello world) \\
-[pid_tuning?id=pid_tuning&s[]=pid|PID tuning)
+[Open Source & the FABtotum Personal Fabricator](open_source)  
+[Third-party Heads](upgrades-third-party_heads)  
+[Firmware development: Downloading FABlin, compiling and flashing a new firmware](firmware_development)  
+[forum.fabtotum.cc:showthread.php|Writing plugins: Hello world)  
+[PID Tuning](pid_tuning)
 
 ----
 
@@ -122,7 +114,7 @@ The Fabtotum consists of the following parts:
 
 ### Versions ###
 
-[versions|FABtotum versions )
+[FABtotum versions](versions)  
 
 ### Additional parts ###
 
