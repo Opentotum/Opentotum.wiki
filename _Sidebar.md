@@ -11,7 +11,7 @@
  *  Hardware Troubleshooting  
 * 3D Printing  
 * CNC subtractive Machining  
- * [[Hello World!|Hello-World]]   
+ * [[Hello World!|CNC-Hello-World]]   
  * [[2D Milling Workflow|2D-Milling-workflow]]  
  * [[3D Milling Workflow|3D-Milling-workflow]]    
  * [[4Axis Milling Workflow|4-Axis-milling-workflow]]  
@@ -21,7 +21,7 @@
  * [[Fusion 360 CAM setting|Fusion-360-CAM-setting]]  
  * [[Mills and drills|Mill-and-drills]]  
  * [[Materials|Materials]]  
- * [[Post-Processors|Post-Processors]]  
+ * [[Post-Processors|CNC-Post-Processors]]  
 * 3D Scanning  
 * Software  
     * [[G-Code|G-Code]]  
