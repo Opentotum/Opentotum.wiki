@@ -36,7 +36,7 @@
     * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]]  
 * Hardware Mods  
     * [[Alessio's hybrid bed v1 pogo pins removal|Hybrid-bed-v1-spring-loaded-connector-(aka-pogo-pins)-removal]]
-    * [[Converting a hybrid head v1 into a milling head|hybrid-head-v1-extruder-removal]]
+    * [[Converting a hybrid head v1 into a milling only head|hybrid-head-v1-extruder-removal]]
 * Software Mods
     * [[Accelerate bootup with RPI3 and FIXED IP address|accelerate-bootup-rpi3-fixed-ip]]  
 * Firmware Mods
