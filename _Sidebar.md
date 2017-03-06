@@ -39,6 +39,7 @@
     * [[Converting a hybrid head v1 into a milling only head|hybrid-head-v1-extruder-removal]]
 * Software Mods
     * [[Accelerate bootup with RPI3 and FIXED IP address|accelerate-bootup-rpi3-fixed-ip]]  
+    * [[Adding a touchscreen to the FAB|adding-touchscreen-fab]]  
 * Firmware Mods
     * Placeholder    
 * Plugins  
