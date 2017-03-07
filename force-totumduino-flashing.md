@@ -47,3 +47,4 @@ Note: Probably it suffices to kill monitor.py. If you try and it works let us kn
 
 `sudo /usr/bin/avrdude -D -q -V -p atmega1280 -C /etc/avrdude.conf -c arduino -b 57600 -P /dev/ttyAMA0 -U flash:w:Marlin.cpp.hex:i`  
 
+**NOTE: In a second try it has sufficed to me to kill the process "python /var/www/fabui/python/monitor.py"**
