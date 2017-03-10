@@ -37,6 +37,7 @@
 * Hardware Mods  
     * [[Alessio's hybrid bed v1 pogo pins removal|Hybrid-bed-v1-spring-loaded-connector-(aka-pogo-pins)-removal]]
     * [[Converting a hybrid head v1 into a milling only head|hybrid-head-v1-extruder-removal]]
+    * [[Totumduino wire soldering points|totumduino-solder-points]]
 * Software Mods
     * [[Accelerate bootup with RPI3 and FIXED IP address|accelerate-bootup-rpi3-fixed-ip]]  
     * [[Adding a touchscreen to the FAB|adding-touchscreen-fab]]  
