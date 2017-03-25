@@ -44,7 +44,8 @@
 * Firmware Mods
     * Placeholder    
 * Plugins  
-    * [[Tohara's joystickjog plugin|joystickjog]]
+    * [[Tohara's joystickjog plugin|joystickjog]]  
+    * [[Simplepidtune|simplepidtune]]  
 * About Fabtotum  
 * Additional Resources  
  * Community Created Models  
