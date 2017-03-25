@@ -14,7 +14,7 @@ These instructions have been tested with FAB UI beta v.0.985. This is what you g
 `cd /var/www/fabui/application/plugins`  
 
 3. Clone the repo:  
-`git clone https://github.com/FABtotum/simplepidtune.git`
+`git clone https://github.com/FAB-UI-plugins/joystickjog.git`
 
 # Updating the plugin from Git
 
