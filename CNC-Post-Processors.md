@@ -56,11 +56,12 @@ Tip: This mergepostprocessedfiles.sh script is born deprecated, because FlatCAM 
 The result is also gcode that is not usable with the FABtotum. But I have written a post processor for Heekscad that you can download from here. This is much more integrated that in the FlatCAM case, you just install it once and then all the gcode that is generated is compatible with the FAB.
 
 In the repo there is an installation script that is Linux and distribution specific. The idea is that you have to copy the machines.xml file to the directory where all your machine definitions reside, in my case /usr/share/heekscnc/machines.xml and marlin.py to the directory containing the post-processor scripts, in my case /usr/lib/heekscnc/nc/marlin.py.
+
 4. Makercam post-processor
 
 This is a bash script. I runs on any Linux bash. If you are using Windows look here to know how to set up a bash environment in Windows.
 
-The script can be downloaded from here.
+The script can be downloaded from [here](https://github.com/alessiocavalieri/MakerCAM2FABtotum).
 
 Usage:
 
