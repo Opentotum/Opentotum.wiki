@@ -48,7 +48,7 @@
     * [[Tohara's joystickjog plugin|joystickjog]]  
     * [[Simplepidtune|simplepidtune]]  
 * Related repositories  
-    * [[tgy and FAB-ESC|tgy-esc]]
+    * [[tgy and FAB-ESC|TGY-ESC-firmware---Milling-head]]
 * About Fabtotum  
 * Additional Resources  
  * Community Created Models  
