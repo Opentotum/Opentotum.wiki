@@ -3,7 +3,7 @@
 
 # Objective
 
-This guide is focused to upgrading Totumduino v1 at FABlin firmware 1.1.0.2, after installing Colibri i'm not able to communicate with the Totumduino and also i'm not able to upgrade to a newer firmware, so i've decided to try to reinstall the Arduino bootloader, with success.
+This guide is focused to upgrading Totumduino v1 at FABlin firmware 1.1.0.2, after installing Colibri i'm not able to communicate with the Totumduino and also i'm not able to upgrade to a newer firmware, so i've decided to try to reinstall the Arduino bootloader using [ICSP](https://en.wikipedia.org/wiki/In-system_programming) method, with success.
 
 # Disclaimer
 
@@ -15,11 +15,11 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 
 Double check all disconnections / reconnections.
 
-# Prerequisite
+# Prerequisites
 Hardware: 
-* USBASP programmer (official web site: http://www.fischl.de/usbasp/ )
-* ATMEL ICSP adapter from 10 to 6 pin (called also USBASP 10 to 6 Pin Adapter ISP 51 for ATMEL AVR USB Programmer for Arduino) 
-* avrdude installed on your PC (officiale web site: http://www.nongnu.org/avrdude/ )
+* USBASP programmer (official web site: http://www.fischl.de/usbasp/ ), on Linux and Mac it works out of the box, in [Windows require a driver](http://zadig.akeo.ie/), refer to the offical web site for installation - it cost 1 to 5€
+* ATMEL ICSP adapter from 10 to 6 pin (called also USBASP 10 to 6 Pin Adapter ISP 51 for ATMEL AVR USB Programmer for Arduino) - it cost 1 to 3€, generally in bundle with an USBASP it's cheap
+* avrdude installed on your PC (official web site: http://www.nongnu.org/avrdude/ ) - in this guide i use it on Ubuntu 16.04 operating system
 * an internet connection for downloading the bootloader from Arduino official Github repository
 
 # Process
