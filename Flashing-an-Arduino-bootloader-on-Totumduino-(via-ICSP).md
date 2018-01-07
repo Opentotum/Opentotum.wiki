@@ -17,9 +17,9 @@ Double check all disconnections / reconnections.
 
 # Prerequisite
 Hardware: 
-* USBASP programmer
+* USBASP programmer (official web site: http://www.fischl.de/usbasp/ )
 * ATMEL ICSP adapter from 10 to 6 pin (called also USBASP 10 to 6 Pin Adapter ISP 51 for ATMEL AVR USB Programmer for Arduino) 
-* avrdude installed on your PC
+* avrdude installed on your PC (officiale web site: http://www.nongnu.org/avrdude/ )
 * an internet connection for downloading the bootloader from Arduino official Github repository
 
 # Process
