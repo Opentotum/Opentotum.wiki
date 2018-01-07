@@ -30,9 +30,11 @@ Hardware:
 5 - connect the USBASP ICSP programmer to the ICSP port on the Totumduino
 6 - connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
 7 - make a backup of the actual firmware of the Totumduino
+'''
 # mkdir flash_totumduino
 # cd flash_totumduino
 # sudo avrdude -p m1280 -cusbasp -v -U flash:r:flash.hex:i
+
 8 - download from Arduino's Github official repository the official Arduino bootloader for the Atmel atMega1280 microcontroller
 # wget https://raw.githubusercontent.com/arduino/Arduino/master/hardware/arduino/avr/bootloaders/atmega/ATmegaBOOT_168_atmega1280.hex
 9 - flash the original bootloader on the Totumduino
