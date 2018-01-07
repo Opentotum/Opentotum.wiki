@@ -43,7 +43,7 @@
     * [[Accelerate bootup with RPI3 and FIXED IP address|accelerate-bootup-rpi3-fixed-ip]]  
     * [[Adding a touchscreen to the FAB|adding-touchscreen-fab]]  
 * Firmware Mods
-    * Placeholder    
+    * [[Flashing a bootloader on Totumduino|flashing-bootloader-totumduino]]     
 * Plugins  
     * [[Tohara's joystickjog plugin|joystickjog]]  
     * [[Simplepidtune|simplepidtune]]  
