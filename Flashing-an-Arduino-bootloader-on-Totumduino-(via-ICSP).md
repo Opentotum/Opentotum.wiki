@@ -22,6 +22,7 @@ Hardware:
 * avrdude installed on your PC (official web site: http://www.nongnu.org/avrdude/ ) - in this guide i use it on Ubuntu 16.04 operating system, you can easily install avrdude on Ubuntu via command line with
 ```
 # sudo apt-get install avrdude
+```
 
 * an internet connection for downloading the bootloader from Arduino official Github repository
 
