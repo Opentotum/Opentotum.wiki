@@ -16,18 +16,18 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 Double check all disconnections / reconnections.
 
 # Prerequisites
-Hardware: 
+##Hardware: 
 * USBASP programmer (official web site: http://www.fischl.de/usbasp/ ), on Linux and Mac it works out of the box, in [Windows require a driver](http://zadig.akeo.ie/), refer to the offical web site for installation - it cost 1 to 5€
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/ubsasp_programmer.jpg]]
 * ATMEL ICSP adapter from 10 to 6 pin (called also USBASP 10 to 6 Pin Adapter ISP 51 for ATMEL AVR USB Programmer for Arduino) - it cost 1 to 3€, generally in bundle with an USBASP it's cheap
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/ATMEL_ICSP_adapter_from_10_to_6_pin.jpg]]
 
-Software:
+##Software:
 * avrdude installed on your PC (official web site: http://www.nongnu.org/avrdude/ ) - in this guide i use it on Ubuntu 16.04 operating system, you can easily install avrdude on Ubuntu via command line with
 ```
 # sudo apt-get install avrdude
 ```
-Other:
+##Other:
 * an internet connection for downloading the bootloader from Arduino official Github repository
 
 # Process
