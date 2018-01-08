@@ -1,6 +1,3 @@
-# **!!!WORK IN PROGRESS!!! DON'T USE THIS GUIDE NOW!!!**
-
-
 # Objective
 
 This guide is focused to upgrading Totumduino v1 at FABlin firmware 1.1.0.2, after installing Colibri i'm not able to communicate with the Totumduino and also i'm not able to upgrade to a newer firmware, so i've decided to try to reinstall the Arduino bootloader using [ICSP](https://en.wikipedia.org/wiki/In-system_programming) method, with success.
@@ -65,7 +62,7 @@ This commands make a copy of the flash of the Totumduino in the file original_fl
 15. **!!! VERY IMPORTANT!!!** reconnect the Totumduino cooling fan (big fan) !!! This fan cool the Allegro A4988 stepper motor drivers !!!
 16. Reconnect the Raspberry Pi
 17. Power on the Fabtotum
-18. Wait 2 minutes, no ambilight are powered on (alone in the dark) because there is no firmware on Totumduino. 
+18. Wait 2 minutes, no ambilight are powered on (alone in the dark) and no beeps because there is no firmware on Totumduino. 
 19. Connect to the FABui web interface
 20. Go on Maintenance -> Firmware -> Firmware 1.1.0.2 (Download) -> click on Flash Firmware blue button
 21. If all goes right, you can enjoy the latest software upgrades on a V0 FABtotum
