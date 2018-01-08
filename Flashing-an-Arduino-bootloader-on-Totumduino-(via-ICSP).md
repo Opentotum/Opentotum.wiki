@@ -37,12 +37,12 @@ Double check all disconnections / reconnections.
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Raspberry_Pi_removed_from_Totumduino_and_fan_connectors.jpg]]
 4. Disconnect the Totumduino cooling fan (big fan)
 5. Disconnect the electronic vane fan (small fan)
-6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino !!! WARNING RESPECT DIRECTION !!! the pin 1 of the programmer must correspond to pin 1 of the totumduino
+6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino **!!! WARNING RESPECT DIRECTION !!!** the pin 1 of the programmer must correspond to pin 1 of the totumduino
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
-7. - connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
-8. - make a backup of the actual firmware of the Totumduino
+7. connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
+8. make a backup of the actual firmware of the Totumduino
 ```
 # mkdir flash_totumduino
 # cd flash_totumduino
@@ -50,18 +50,22 @@ Double check all disconnections / reconnections.
 ```
 This commands make a copy of the flash of the Totumduino in the file original_flash.hex
 
-8 - download from Arduino's Github official repository the official Arduino bootloader for the Atmel atMega1280 microcontroller
+9. download from Arduino's Github official repository the official Arduino bootloader for the Atmel atMega1280 microcontroller
+```
 # wget https://raw.githubusercontent.com/arduino/Arduino/master/hardware/arduino/avr/bootloaders/atmega/ATmegaBOOT_168_atmega1280.hex
-9 - flash the original bootloader on the Totumduino
+```
+10. flash the original bootloader on the Totumduino
+```
 # sudo avrdude -c usbasp -p m1280 -U flash:w:ATmegaBOOT_168_atmega1280.hex
-10 - if all goes ok, a green led on the Totumduino will flash (this is the standard Arduino blink sketch behaviour)
-11 - disconnect the USBASP from the USB port of a PC
-12 - disconnect the USBASP ICSP programmer from the ICSP port on the Totumduino
-13 - reconnect the electronic vane fan (small fan)
-14 - VERY IMPORTANT!!! reconnect the Totumduino cooling fan (big fan) !!! This fan cool the Allegro's stepper motor drivers !!!
-15 - Reconnect the Raspberry Pi
-16 - Power on the Fabtotum
-17 - Wait 2 minutes, because no firmware on Totumduino, no ambilight are powered on (alone in the dark :slightly_smiling_face: )
-18 - Connect to the FABui web interface
-19 - Maintenance -> Firmware -> Firmware 1.1.0.2 (Download) -> click on Flash Firmware blue button
-20 - Now you can enjoy the latest software upgrades on a V0 FABtotum
+```
+11. If all goes ok, a green led on the Totumduino will flash (this is the standard Arduino blink sketch behaviour)
+12. Disconnect the USBASP from the USB port of a PC
+13. Disconnect the USBASP ICSP programmer from the ICSP port on the Totumduino
+14. Reconnect the electronic vane fan (small fan)
+15. **!!! VERY IMPORTANT!!!** reconnect the Totumduino cooling fan (big fan) !!! This fan cool the Allegro A4988 stepper motor drivers !!!
+16. Reconnect the Raspberry Pi
+17. Power on the Fabtotum
+18. Wait 2 minutes, no ambilight are powered on (alone in the dark) because there is no firmware on Totumduino. 
+19. Connect to the FABui web interface
+20. Go on Maintenance -> Firmware -> Firmware 1.1.0.2 (Download) -> click on Flash Firmware blue button
+21. If all goes right, you can enjoy the latest software upgrades on a V0 FABtotum
