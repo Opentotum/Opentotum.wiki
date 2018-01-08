@@ -32,12 +32,17 @@ Double check all disconnections / reconnections.
 
 # Process
 1. Poweroff the FABtotum via FABui
-2. Remove the Raspberry Pi, disconnect the Raspi connector from Totumduino connector
-3. Disconnect the Totumduino cooling fan (big fan)
-4. Disconnect the electronic vane fan (small fan)
-5 - connect the USBASP ICSP programmer to the ICSP port on the Totumduino
-6 - connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
-7 - make a backup of the actual firmware of the Totumduino
+2. Turn off the power switch and disconnect the mains cable
+3. Remove the Raspberry Pi, disconnect the Raspi connector from Totumduino connector
+[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Raspberry_Pi_removed_from_Totumduino_and_fan_connectors.jpg]]
+4. Disconnect the Totumduino cooling fan (big fan)
+5. Disconnect the electronic vane fan (small fan)
+6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino !!! WARNING RESPECT DIRECTION !!! the pin 1 of the programmer must correspond to pin 1 of the totumduino
+[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
+[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
+[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
+7. - connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
+8. - make a backup of the actual firmware of the Totumduino
 '''
 # mkdir flash_totumduino
 # cd flash_totumduino
