@@ -36,7 +36,7 @@ Double check all disconnections / reconnections.
 5. Disconnect the electronic vane fan (small fan)
 6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino **!!! WARNING RESPECT DIRECTION !!!** the pin 1 of the programmer must correspond to pin 1 of the totumduino
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
-[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-2.jpg]](https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg)
+[[https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]](https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg)
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-3.jpg]]
 7. connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
 8. make a backup of the actual firmware of the Totumduino
