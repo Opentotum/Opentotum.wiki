@@ -66,3 +66,8 @@ This commands make a copy of the flash of the Totumduino in the file original_fl
 19. Connect to the FABui web interface
 20. Go on Maintenance -> Firmware -> Firmware 1.1.0.2 (Download) -> click on Flash Firmware blue button
 21. If all goes right, you can enjoy the latest software upgrades on a V0 FABtotum
+
+
+
+
+P.s.: The USBASP programmer is a my old friend :) https://itink.it/wiki/doku.php?id=en:tinkering:microcontrollers:miniusbdiggerjoystick
