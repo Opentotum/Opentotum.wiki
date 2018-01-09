@@ -34,13 +34,14 @@ Double check all disconnections / reconnections.
 [[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Raspberry_Pi_removed_from_Totumduino_and_fan_connectors.jpg]]
 4. Disconnect the Totumduino cooling fan (big fan)
 5. Disconnect the electronic vane fan (small fan)
-6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino **!!! WARNING RESPECT DIRECTION !!!** the pin 1 of the programmer must correspond to pin 1 of the totumduino
-[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg]]
-[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-2.jpg]]([[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-2.jpg]])
+6. Connect the USBASP ICSP programmer to the ICSP port on the Totumduino **!!! WARNING RESPECT DIRECTION !!!** the pin 1 of the programmer must correspond to pin 1 of the totumduino (click to on image to get larger version)
+
+[![Connnect USBASP to Totumduino, 1](images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg)](https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-1.jpg)
 
 [![Connnect USBASP to Totumduino, 2](images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-2.jpg)](https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-2.jpg)
 
-[[images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-3.jpg]]
+[![Connnect USBASP to Totumduino, 3](images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-3.jpg)](https://raw.githubusercontent.com/wiki/Opentotum/Opentotum/images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/Connect_USBASP_to_Totumduino-3.jpg)
+
 7. connect the USBASP to a USB port of a PC, the Totumduino will beep, it will be powered via USBASP
 8. make a backup of the actual firmware of the Totumduino
 ```
