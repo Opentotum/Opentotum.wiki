@@ -1,6 +1,6 @@
 # Objective
 
-This guide is focused to upgrading Totumduino v1 at FABlin firmware 1.1.0.2, after installing Colibri i'm not able to communicate with the Totumduino and also i'm not able to upgrade to a newer firmware, so i've decided to try to reinstall the Arduino bootloader using [ICSP](https://en.wikipedia.org/wiki/In-system_programming) method.
+This guide is focused to upgrading Totumduino v1 at FABlin firmware 1.1.0.2, after installing Colibri i was not able to communicate with the Totumduino and also i was not able to upgrade to a newer firmware, so i've decided to try to reinstall the Arduino bootloader using [ICSP](https://en.wikipedia.org/wiki/In-system_programming) method.
 
 Tested with Raspberry Pi 1 and 3, with success.
 
