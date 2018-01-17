@@ -14,7 +14,7 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 
 Double check all disconnections / reconnections.
 
-[!(https://img.youtube.com/vi/d6Wqv85rLcc/0.jpg)]](https://www.youtube.com/watch?v=d6Wqv85rLcc)
+[!(https://img.youtube.com/vi/d6Wqv85rLcc/0.jpg)](https://www.youtube.com/watch?v=d6Wqv85rLcc)
 
 # Prerequisites
 ## Hardware: 
