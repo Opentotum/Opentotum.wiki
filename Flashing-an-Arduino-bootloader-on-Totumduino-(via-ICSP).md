@@ -14,6 +14,9 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 
 Double check all disconnections / reconnections.
 
+# Overview video
+[![YouTube Video](images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/youtube_video.png)](https://youtu.be/d6Wqv85rLcc)
+
 # Prerequisites
 ## Hardware: 
 * USBASP programmer (official web site: http://www.fischl.de/usbasp/ ), on Linux and Mac it works out of the box, in [Windows require a driver](http://zadig.akeo.ie/), refer to the offical web site for installation - it cost 1 to 5€
