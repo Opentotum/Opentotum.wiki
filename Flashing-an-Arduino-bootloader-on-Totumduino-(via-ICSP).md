@@ -14,6 +14,8 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 
 Double check all disconnections / reconnections.
 
+(https://img.youtube.com/vi/d6Wqv85rLcc/0.jpg)](https://www.youtube.com/watch?v=d6Wqv85rLcc)
+
 # Prerequisites
 ## Hardware: 
 * USBASP programmer (official web site: http://www.fischl.de/usbasp/ ), on Linux and Mac it works out of the box, in [Windows require a driver](http://zadig.akeo.ie/), refer to the offical web site for installation - it cost 1 to 5€
