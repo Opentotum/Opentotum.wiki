@@ -35,6 +35,7 @@
 * DIY Heads  
     * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]]  
     * [[Alessio's DIY protohead framework v1 (bowden / direct)|https://github.com/alessiocavalieri/FABtotum_protohead_framework_v1/wiki]]  
+    * [[DIY protohead PCB (Based on Imarin's DIY PCB|DIY_protohead_PCB_based_on_Imarins_DIY_PCB]]  
 * Hardware Mods  
     * [[Alessio's hybrid bed v1 pogo pins removal|Hybrid-bed-v1-spring-loaded-connector-(aka-pogo-pins)-removal]]
     * [[Converting a hybrid head v1 into a milling only head|hybrid-head-v1-extruder-removal]]
