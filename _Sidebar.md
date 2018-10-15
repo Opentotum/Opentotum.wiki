@@ -25,6 +25,7 @@
 * 3D Scanning  
 * Software  
     * [[G-Code|G-Code]]  
+    * [[Imagescan, a G-Code generator for laser head|Imagescan-a-G-Code-generator-for-laser-head]]  
 * Development  
 * Upgrades  
  * Versions  
