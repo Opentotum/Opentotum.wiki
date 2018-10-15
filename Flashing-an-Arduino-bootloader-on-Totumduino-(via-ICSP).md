@@ -15,7 +15,7 @@ If you not reconect the fans (as exaplained in steps 13 and 14) you risk to fry 
 Double check all disconnections / reconnections.
 
 # Overview video
-[![YouTube Video](images/Flashing-an-Arduino-bootloader-on-Totumduino-via-ICSP/youtube_video.png)](https://youtu.be/d6Wqv85rLcc)
+[![YouTube Video](https://img.youtube.com/vi/d6Wqv85rLcc/3.jpg)](https://youtu.be/d6Wqv85rLcc)
 
 # Prerequisites
 ## Hardware: 
