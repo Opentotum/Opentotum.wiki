@@ -13,5 +13,5 @@ Replace /root/out with your path eg. */home/myuser/supercoolfolder*
 docker build --rm -t totumduinobuilder .
 docker run --rm -v /root/out:/out totumduinobuilder
 ```
-After the docker exits you should now have a new file called totumduino_(thecurrentdate).hex in your outputfolder  
+After the docker exits you should now have a new file called totumduino_(thecurrentdate).hex in your outputfolder.  
 (remeber the /home/myuser/supercoolfolder?)
