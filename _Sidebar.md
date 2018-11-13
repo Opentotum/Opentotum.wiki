@@ -31,7 +31,8 @@
  * Versions  
  * Additional parts  
  * Hardware Improvements  
- * Additional Firmware  
+ * Firmware Fablin  
+    * [[Compile with Docker|Compile-FABlin-from-Docker]]
  * [[Force Totumduino flashing|force-totumduino-flashing]]
 * DIY Heads  
     * [[Imarin's DIY Bowden head v6|imarin-diy-bowden-v6]]  
