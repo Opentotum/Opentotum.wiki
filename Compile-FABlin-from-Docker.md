@@ -10,6 +10,8 @@ To learn how to install **Docker** please visit [docker.com](https://docs.docker
 After you finished the Docker installation copy the following two lines into your terminal (shell/bash/zsh/whatever)  
 Replace /root/out with your path eg. */home/myuser/supercoolfolder*
 ```
+git clone https://github.com/Opentotum/FABlin.git
+cd FABlin
 docker build --rm -t totumduinobuilder .
 docker run --rm -v /root/out:/out totumduinobuilder
 ```
