@@ -44,7 +44,8 @@
     * [[Totumduino wire soldering points|totumduino-solder-points]]
 * Software Mods
     * [[Accelerate bootup with RPI3 and FIXED IP address|accelerate-bootup-rpi3-fixed-ip]]  
-    * [[Adding a touchscreen to the FAB|adding-touchscreen-fab]]  
+    * [[Adding a touchscreen to the FAB|adding-touchscreen-fab]]
+    * [[Imagescan Laser software|https://github.com/PaoloZa/Imagescan]]
 * Firmware Mods
     * [[Flashing an Arduino bootloader on Totumduino (via ICSP)|Flashing-an-Arduino-bootloader-on-Totumduino-(via-ICSP)]]     
 * Plugins  
