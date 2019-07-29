@@ -41,3 +41,7 @@ The intermediate step via LibreCAD is necessary as otherwise Heekscad imports th
 **Toolchain 4: Gerber Flatcam FABtotum**
 
 Flatcam does not currently support successive passes at different depths. So you will have to make sure that you use a mill configuration that withstands the tool deflection during the milling or your tool will break. Not having sucesive passes at different depths puts a limitation on the smaller mill diameter you may use, or the type of tool (engraving V shaped vs endmill).
+
+**Toolchain 5: Autodesk Fusion 360**
+
+See [[this page.|Fusion-360-CAM-setting]]
