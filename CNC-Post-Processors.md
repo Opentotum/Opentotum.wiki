@@ -67,9 +67,6 @@ In the repo there is an installation script that is Linux and distribution speci
 
 **4. Makercam post-processor**
 
-(under construction)
-
-
 # MakerCAM2FABtotum
 GCODE postprocessor from MakerCAM to FABtotum (FABlin)
 
@@ -143,3 +140,27 @@ like so:
 hit enter and a _postprocessed.gcode file should apear in you folder alongside the original. You can then load the _postprocessed.gcode file into the FABtotum object manager and use it for milling!
 
 Seems simple now so I hope this works for you but as said above, if not let me know and ill see what I can do.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# lw2fabtotum
+GCODE postprocessor from [LaserWeb](https://github.com/LaserWeb/LaserWeb4/wiki) to FABtotum  
+
+is a CAM gcode post processor from LaserWeb generated gcode to FABlin (Marlin based) CNC firware, for laser pourposes.
+
+# How to find them
+
+https://github.com/pisuke/lw2fabtotum
